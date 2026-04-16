@@ -1,0 +1,16 @@
+2026/01/04-14:03:30.229 a68 Creating DB C:\Users\Lenovo\AppData\Local\Temp\flutter_tools.ad7a5293\flutter_tools_chrome_device.9618e927\Default\IndexedDB\http_localhost_51431.indexeddb.leveldb since it was missing.
+2026/01/04-14:03:30.235 a68 Reusing MANIFEST C:\Users\Lenovo\AppData\Local\Temp\flutter_tools.ad7a5293\flutter_tools_chrome_device.9618e927\Default\IndexedDB\http_localhost_51431.indexeddb.leveldb/MANIFEST-000001
+2026/01/04-14:03:30.255 2f48 Level-0 table #5: started
+2026/01/04-14:03:30.258 2f48 Level-0 table #5: 1313 bytes OK
+2026/01/04-14:03:30.260 2f48 Delete type=0 #3
+2026/01/04-14:03:30.261 2f48 Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/01/04-14:03:30.270 2f48 Level-0 table #7: started
+2026/01/04-14:03:30.272 2f48 Level-0 table #7: 1934 bytes OK
+2026/01/04-14:03:30.275 2f48 Delete type=0 #4
+2026/01/04-14:03:30.275 628 Manual compaction at level-0 from '\x00\x04\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/01/04-14:07:08.670 628 Compacting 1@1 + 1@2 files
+2026/01/04-14:07:08.675 628 Generated table #8@1: 39 keys, 1345 bytes
+2026/01/04-14:07:08.676 628 Compacted 1@1 + 1@2 files => 1345 bytes
+2026/01/04-14:07:08.679 628 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/01/04-14:07:08.680 628 Delete type=2 #5
+2026/01/04-14:07:08.680 628 Delete type=2 #7
